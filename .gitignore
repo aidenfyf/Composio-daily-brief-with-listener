@@ -1,0 +1,16 @@
+# Local config (your channel + account references)
+config.sh
+
+# Runtime data / logs (may contain email content)
+.local/
+*.log
+last-processed.ts
+
+# Secrets — never commit
+.env
+credentials.json
+token.json
+
+# OS / editor noise
+.DS_Store
+.tmp/

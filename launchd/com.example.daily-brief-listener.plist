@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Template. Runs the reply-LISTENER every 5 minutes (300s). Optional — only if you
+     want the two-way Slack control surface (reply to the brief and get answers). -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.example.daily-brief-listener</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/USERNAME/path/to/Composio-daily-brief-with-listener/bin/daily-brief-listener.sh</string>
+  </array>
+  <key>StartInterval</key>
+  <integer>300</integer>
+  <key>RunAtLoad</key>
+  <false/>
+  <key>StandardOutPath</key>
+  <string>/Users/USERNAME/.local/share/daily-brief/listener-launchd.out</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/USERNAME/.local/share/daily-brief/listener-launchd.err</string>
+</dict>
+</plist>
