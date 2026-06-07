@@ -1,4 +1,4 @@
-# Slack Daily Brief — a personal "stay in the loop" system
+# Composio Daily Brief with Listener — a personal "stay in the loop" system
 
 > A working setup that posts a **daily email brief** and a **daily news brief** to a private
 > Slack channel every weekday morning — and lets me **reply to the brief in Slack** to clean my
